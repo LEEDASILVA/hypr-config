@@ -7,7 +7,7 @@ hyprland config for Arch Linux, written in Lua
 ```sh
 sudo pacman -S hyprland hyprlock hypridle hyprpaper hyprpolkitagent \
   waybar wofi mako kitty tmux dolphin firefox cliphist wl-clipboard \
-  grim slurp libnotify brightnessctl playerctl network-manager-applet blueman
+  grim slurp libnotify brightnessctl playerctl network-manager-applet blueman flameshot
 
 git clone git@github.com:LEEDASILVA/hypr-config.git ~/.config/hypr
 ```
@@ -73,7 +73,8 @@ Press `SUPER + /` to see this list on screen
 | `SUPER + Escape`    | Lock screen                            |
 | `SUPER + SHIFT + M` | Log out                                |
 | `SUPER + SHIFT + N` | Do not disturb                         |
-| `Print`             | Screenshot region to clipboard         |
+| `Print`             | Screenshot with Flameshot              |
+| `SUPER + Print`     | Screenshot region to clipboard         |
 | `SHIFT + Print`     | Screenshot to `~/Pictures/Screenshots` |
 
 Volume, mute, brightness and media keys also work, including on the lock screen.
